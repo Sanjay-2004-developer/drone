@@ -1,0 +1,24 @@
+package com.google.android.gms.internal.ads;
+
+import android.util.JsonReader;
+import com.mbridge.msdk.foundation.entity.CampaignEx;
+import java.io.IOException;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* compiled from: com.google.android.gms:play-services-ads@@22.6.0 */
+/* loaded from: classes2.dex */
+public final class zzfea {
+    public final String zza;
+    public final String zzb;
+    public final JSONObject zzc;
+    public final JSONObject zzd;
+
+    zzfea(JsonReader jsonReader) throws IllegalStateException, IOException, JSONException, NumberFormatException {
+        JSONObject zzh = com.google.android.gms.ads.internal.util.zzbw.zzh(jsonReader);
+        this.zzd = zzh;
+        this.zza = zzh.optString(CampaignEx.JSON_KEY_AD_HTML, null);
+        this.zzb = zzh.optString("ad_base_url", null);
+        this.zzc = zzh.optJSONObject("ad_json");
+    }
+}

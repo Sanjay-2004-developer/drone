@@ -1,0 +1,136 @@
+package com.google.android.gms.internal.ads;
+
+/* compiled from: com.google.android.gms:play-services-ads@@22.6.0 */
+/* loaded from: classes2.dex */
+public final class zzfzf {
+    private static final long[][] zza = {new long[]{291830, 126401071349994536L}, new long[]{885594168, 725270293939359937L, 3569819667048198375L}, new long[]{273919523040L, 15, 7363882082L, 992620450144556L}, new long[]{47636622961200L, 2, 2570940, 211991001, 3749873356L}, new long[]{7999252175582850L, 2, 4130806001517L, 149795463772692060L, 186635894390467037L, 3967304179347715805L}, new long[]{585226005592931976L, 2, 123635709730000L, 9233062284813009L, 43835965440333360L, 761179012939631437L, 1263739024124850375L}, new long[]{Long.MAX_VALUE, 2, 325, 9375, 28178, 450775, 9780504, 1795265022}};
+
+    public static long zzb(long j2, long j3) {
+        zzfzg.zza("a", j2);
+        zzfzg.zza("b", j3);
+        if (j2 == 0) {
+            return j3;
+        }
+        if (j3 == 0) {
+            return j2;
+        }
+        int numberOfTrailingZeros = Long.numberOfTrailingZeros(j2);
+        long j4 = j2 >> numberOfTrailingZeros;
+        int numberOfTrailingZeros2 = Long.numberOfTrailingZeros(j3);
+        long j5 = j3 >> numberOfTrailingZeros2;
+        while (j4 != j5) {
+            long j6 = j4 - j5;
+            long j7 = (j6 >> 63) & j6;
+            long j8 = (j6 - j7) - j7;
+            j4 = j8 >> Long.numberOfTrailingZeros(j8);
+            j5 += j7;
+        }
+        return j4 << Math.min(numberOfTrailingZeros, numberOfTrailingZeros2);
+    }
+
+    public static long zzc(long j2, long j3) {
+        int numberOfLeadingZeros = Long.numberOfLeadingZeros(j2) + Long.numberOfLeadingZeros(~j2) + Long.numberOfLeadingZeros(j3) + Long.numberOfLeadingZeros(~j3);
+        if (numberOfLeadingZeros > 65) {
+            return j2 * j3;
+        }
+        long j4 = ((j2 ^ j3) >>> 63) + Long.MAX_VALUE;
+        if ((numberOfLeadingZeros < 64) || ((j3 == Long.MIN_VALUE) & (j2 < 0))) {
+            return j4;
+        }
+        long j5 = j2 * j3;
+        return (j2 == 0 || j5 / j2 == j3) ? j5 : j4;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:17:0x0051, code lost:
+    
+        if (r8 == false) goto L29;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:19:0x004a, code lost:
+    
+        if (r9 > 0) goto L25;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:20:0x004d, code lost:
+    
+        if (r9 < 0) goto L25;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static long zza(long r8, long r10, java.math.RoundingMode r12) {
+        /*
+            r12.getClass()
+            long r0 = r8 / r10
+            long r2 = r10 * r0
+            long r2 = r8 - r2
+            r4 = 0
+            int r6 = (r2 > r4 ? 1 : (r2 == r4 ? 0 : -1))
+            if (r6 != 0) goto L10
+            goto L59
+        L10:
+            long r8 = r8 ^ r10
+            int[] r6 = com.google.android.gms.internal.ads.zzfze.zza
+            int r7 = r12.ordinal()
+            r6 = r6[r7]
+            r7 = 63
+            long r8 = r8 >> r7
+            int r9 = (int) r8
+            r8 = 1
+            r9 = r9 | r8
+            r7 = 0
+            switch(r6) {
+                case 1: goto L56;
+                case 2: goto L59;
+                case 3: goto L4d;
+                case 4: goto L53;
+                case 5: goto L4a;
+                case 6: goto L29;
+                case 7: goto L29;
+                case 8: goto L29;
+                default: goto L23;
+            }
+        L23:
+            java.lang.AssertionError r8 = new java.lang.AssertionError
+            r8.<init>()
+            throw r8
+        L29:
+            long r2 = java.lang.Math.abs(r2)
+            long r10 = java.lang.Math.abs(r10)
+            long r10 = r10 - r2
+            long r2 = r2 - r10
+            int r10 = (r2 > r4 ? 1 : (r2 == r4 ? 0 : -1))
+            if (r10 != 0) goto L47
+            java.math.RoundingMode r10 = java.math.RoundingMode.HALF_UP
+            if (r12 == r10) goto L51
+            java.math.RoundingMode r10 = java.math.RoundingMode.HALF_EVEN
+            if (r12 != r10) goto L50
+            r10 = 1
+            long r10 = r10 & r0
+            int r12 = (r10 > r4 ? 1 : (r10 == r4 ? 0 : -1))
+            if (r12 == 0) goto L50
+            goto L51
+        L47:
+            if (r10 <= 0) goto L50
+            goto L51
+        L4a:
+            if (r9 <= 0) goto L50
+            goto L51
+        L4d:
+            if (r9 >= 0) goto L50
+            goto L51
+        L50:
+            r8 = 0
+        L51:
+            if (r8 == 0) goto L59
+        L53:
+            long r8 = (long) r9
+            long r0 = r0 + r8
+            return r0
+        L56:
+            com.google.android.gms.internal.ads.zzfzg.zzb(r7)
+        L59:
+            return r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.internal.ads.zzfzf.zza(long, long, java.math.RoundingMode):long");
+    }
+}

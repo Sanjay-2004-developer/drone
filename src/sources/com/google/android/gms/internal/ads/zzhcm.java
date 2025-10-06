@@ -1,0 +1,35 @@
+package com.google.android.gms.internal.ads;
+
+/* compiled from: com.google.android.gms:play-services-ads@@22.6.0 */
+/* loaded from: classes2.dex */
+public final class zzhcm extends zzgwi implements zzgxx {
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    private zzhcm() {
+        /*
+            r1 = this;
+            com.google.android.gms.internal.ads.zzhcn r0 = com.google.android.gms.internal.ads.zzhcn.zza()
+            r1.<init>(r0)
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.internal.ads.zzhcm.<init>():void");
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    /* synthetic */ zzhcm(com.google.android.gms.internal.ads.zzhag r1) {
+        /*
+            r0 = this;
+            com.google.android.gms.internal.ads.zzhcn r1 = com.google.android.gms.internal.ads.zzhcn.zza()
+            r0.<init>(r1)
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.internal.ads.zzhcm.<init>(com.google.android.gms.internal.ads.zzhag):void");
+    }
+}
