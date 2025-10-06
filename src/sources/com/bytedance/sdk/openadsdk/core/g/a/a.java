@@ -1,0 +1,27 @@
+package com.bytedance.sdk.openadsdk.core.g.a;
+
+import tv.danmaku.ijk.media.player.IMediaPlayer;
+
+/* compiled from: VastErrorCode.java */
+/* loaded from: classes2.dex */
+public enum a {
+    XML_PARSING_ERROR(100),
+    SCHEMA_VALIDATION_ERROR(101),
+    WRAPPER_TIMEOUT(301),
+    NO_ADS_VAST_RESPONSE(303),
+    GENERAL_LINEAR_AD_ERROR(400),
+    GENERAL_COMPANION_AD_ERROR(600),
+    UNDEFINED_ERROR(IMediaPlayer.MEDIA_INFO_TIMED_TEXT_ERROR);
+
+
+    /* renamed from: h, reason: collision with root package name */
+    private final int f6049h;
+
+    a(int i2) {
+        this.f6049h = i2;
+    }
+
+    public String a() {
+        return String.valueOf(this.f6049h);
+    }
+}

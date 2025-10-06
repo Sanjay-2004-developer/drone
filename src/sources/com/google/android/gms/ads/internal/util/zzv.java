@@ -1,0 +1,39 @@
+package com.google.android.gms.ads.internal.util;
+
+import android.app.Activity;
+import android.content.res.Configuration;
+import android.util.DisplayMetrics;
+import android.view.WindowManager;
+import com.amazon.device.ads.DtbConstants;
+import com.google.android.gms.internal.ads.zzbdc;
+import com.google.android.gms.internal.ads.zzcbg;
+
+/* compiled from: com.google.android.gms:play-services-ads@@22.6.0 */
+/* loaded from: classes2.dex */
+public class zzv extends zzu {
+    static final boolean zzf(int i2, int i3, int i4) {
+        return Math.abs(i2 - i3) <= i4;
+    }
+
+    @Override // com.google.android.gms.ads.internal.util.zzab
+    public final boolean zze(Activity activity, Configuration configuration) {
+        if (!((Boolean) com.google.android.gms.ads.internal.client.zzba.zzc().zza(zzbdc.zzeI)).booleanValue()) {
+            return false;
+        }
+        if (((Boolean) com.google.android.gms.ads.internal.client.zzba.zzc().zza(zzbdc.zzeK)).booleanValue()) {
+            return activity.isInMultiWindowMode();
+        }
+        com.google.android.gms.ads.internal.client.zzay.zzb();
+        int zzx = zzcbg.zzx(activity, configuration.screenHeightDp);
+        int zzx2 = zzcbg.zzx(activity, configuration.screenWidthDp);
+        WindowManager windowManager = (WindowManager) activity.getApplicationContext().getSystemService("window");
+        com.google.android.gms.ads.internal.zzt.zzp();
+        DisplayMetrics zzs = zzt.zzs(windowManager);
+        int i2 = zzs.heightPixels;
+        int i3 = zzs.widthPixels;
+        int identifier = activity.getResources().getIdentifier("status_bar_height", "dimen", DtbConstants.NATIVE_OS_NAME);
+        int dimensionPixelSize = identifier > 0 ? activity.getResources().getDimensionPixelSize(identifier) : 0;
+        int round = ((int) Math.round(activity.getResources().getDisplayMetrics().density + 0.5d)) * ((Integer) com.google.android.gms.ads.internal.client.zzba.zzc().zza(zzbdc.zzeG)).intValue();
+        return (zzf(i2, zzx + dimensionPixelSize, round) && zzf(i3, zzx2, round)) ? false : true;
+    }
+}

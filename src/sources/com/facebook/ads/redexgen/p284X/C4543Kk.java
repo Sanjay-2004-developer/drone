@@ -1,0 +1,121 @@
+package com.facebook.ads.redexgen.p284X;
+
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.res.XmlResourceParser;
+import java.util.Arrays;
+import java.util.concurrent.Executors;
+
+/* renamed from: com.facebook.ads.redexgen.X.Kk */
+/* loaded from: assets/audience_network.dex */
+public final class C4543Kk {
+    public static int A00;
+    public static byte[] A01;
+    public static volatile EnumC4542Kj A02;
+
+    public static String A06(int i2, int i3, int i4) {
+        byte[] copyOfRange = Arrays.copyOfRange(A01, i2, i2 + i3);
+        for (int i5 = 0; i5 < copyOfRange.length; i5++) {
+            copyOfRange[i5] = (byte) ((copyOfRange[i5] ^ i4) ^ 58);
+        }
+        return new String(copyOfRange);
+    }
+
+    public static void A07() {
+        A01 = new byte[]{60, 19, 25, 15, 18, 20, 25, 48, 28, 19, 20, 27, 24, 14, 9, 83, 5, 16, 17, 119, 115, 116, 73, 126, 113, 76, Byte.MAX_VALUE, 104, 105, 115, 117, 116, 2, 4, 18, 4, 90, 4, 19, 28};
+    }
+
+    static {
+        A07();
+        A00 = -1;
+        A02 = EnumC4542Kj.A04;
+    }
+
+    public static int A01(Context context) {
+        if (A02 == EnumC4542Kj.A04) {
+            A08(context);
+        }
+        return A00;
+    }
+
+    public static int A02(Context context) {
+        try {
+            XmlResourceParser parser = context.getAssets().openXmlResourceParser(A06(0, 19, 71));
+            return A05(parser);
+        } catch (Throwable unused) {
+            return 0;
+        }
+    }
+
+    public static int A03(Context context) {
+        try {
+            return context.getPackageManager().getApplicationInfo(context.getPackageName(), 0).minSdkVersion;
+        } catch (PackageManager.NameNotFoundException unused) {
+            return 0;
+        }
+    }
+
+    /* JADX WARN: Incorrect condition in loop: B:11:0x0027 */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static int A05(org.xmlpull.v1.XmlPullParser r5) throws java.io.IOException, org.xmlpull.v1.XmlPullParserException {
+        /*
+        L0:
+            int r1 = r5.next()
+            r0 = 1
+            if (r1 == r0) goto L49
+            int r1 = r5.getEventType()
+            r0 = 2
+            if (r1 != r0) goto L0
+            java.lang.String r3 = r5.getName()
+            r2 = 32
+            r1 = 8
+            r0 = 77
+            java.lang.String r0 = A06(r2, r1, r0)
+            boolean r0 = r3.equals(r0)
+            if (r0 == 0) goto L0
+            r4 = 0
+        L23:
+            int r0 = r5.getAttributeCount()
+            if (r4 >= r0) goto L0
+            java.lang.String r3 = r5.getAttributeName(r4)
+            r2 = 19
+            r1 = 13
+            r0 = 32
+            java.lang.String r0 = A06(r2, r1, r0)
+            boolean r0 = r3.equals(r0)
+            if (r0 == 0) goto L46
+            java.lang.String r0 = r5.getAttributeValue(r4)
+            int r0 = java.lang.Integer.parseInt(r0)
+            return r0
+        L46:
+            int r4 = r4 + 1
+            goto L23
+        L49:
+            r0 = 0
+            return r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.facebook.ads.redexgen.p284X.C4543Kk.A05(org.xmlpull.v1.XmlPullParser):int");
+    }
+
+    public static void A08(Context context) {
+        if (A0A()) {
+            return;
+        }
+        A09(context);
+    }
+
+    public static void A09(Context context) {
+        if (A02 != EnumC4542Kj.A04) {
+            return;
+        }
+        A02 = EnumC4542Kj.A03;
+        Executors.newSingleThreadExecutor().execute(new C5117U1(context));
+    }
+
+    public static boolean A0A() {
+        return A02 == EnumC4542Kj.A02;
+    }
+}

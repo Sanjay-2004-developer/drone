@@ -1,0 +1,21 @@
+package com.google.android.gms.internal.ads;
+
+import com.mbridge.msdk.playercommon.exoplayer2.C7963C;
+
+/* compiled from: com.google.android.gms:play-services-ads@@22.6.0 */
+/* loaded from: classes2.dex */
+public final class zzahm extends zzadd implements zzahn {
+    public zzahm() {
+        super(C7963C.TIME_UNSET, 0L);
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzahn
+    public final long zzc() {
+        return -1L;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzahn
+    public final long zzd(long j2) {
+        return 0L;
+    }
+}

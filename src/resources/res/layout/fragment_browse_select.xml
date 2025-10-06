@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:background="@mipmap/file_bg_list"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+        <ImageView
+            android:id="@+id/browse_select_back"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="5dp"
+            android:src="@mipmap/play_back_icon"
+            android:contentDescription="@null"/>
+        <LinearLayout
+            android:gravity="end|center_vertical"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/browse_select_picture"
+                android:layout_width="150dp"
+                android:layout_height="0dp"
+                android:src="@mipmap/ic_local_picture"
+                android:layout_weight="1"/>
+            <ImageView
+                android:id="@+id/browse_select_video"
+                android:layout_width="150dp"
+                android:layout_height="0dp"
+                android:src="@mipmap/ic_local_video"
+                android:layout_weight="1"/>
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout
+        android:gravity="center"
+        android:id="@+id/browse_select_ad_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="50dp"
+        android:layout_weight="2"/>
+</LinearLayout>

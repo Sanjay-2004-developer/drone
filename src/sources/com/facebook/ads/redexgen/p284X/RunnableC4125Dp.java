@@ -1,0 +1,62 @@
+package com.facebook.ads.redexgen.p284X;
+
+import android.util.Log;
+import com.facebook.ads.internal.exoplayer2.thirdparty.offline.DownloadAction;
+import java.util.Arrays;
+import okio.Utf8;
+
+/* renamed from: com.facebook.ads.redexgen.X.Dp */
+/* loaded from: assets/audience_network.dex */
+public class RunnableC4125Dp implements Runnable {
+    public static byte[] A01;
+    public static String[] A02 = {"trtHxdWfI8aUUasJnLCFOWNhTEgT5SfR", "ildDLLQ3Py5XZqRSamTTI6YoT50zpskF", "dVw5UxmZMKob3SUb3uvB6OES0lFAFJfM", "IR8fXYoB6j0jxnrkbU78JZ5o5XE94BNQ", "b3RCFjVWO3b8eRQaxF9", "jCTIeE11ZTJ65IoFy1xYkV7ELZ3vCqIN", "TgSfnKfrSSedvNLmmcoIbwvrw3BnVtDY", "eNW8IuS2yi6nO7dU30TIFIzk8f1M77f"};
+    public final /* synthetic */ C4134Dy A00;
+
+    public static String A00(int i2, int i3, int i4) {
+        byte[] copyOfRange = Arrays.copyOfRange(A01, i2, i2 + i3);
+        for (int i5 = 0; i5 < copyOfRange.length; i5++) {
+            int i6 = (copyOfRange[i5] ^ i4) ^ 26;
+            if (A02[0].charAt(19) == 't') {
+                throw new RuntimeException();
+            }
+            A02[6] = "Wfj4XOUJd4uRzIFmDg2tyEJWBqTNOatQ";
+            copyOfRange[i5] = (byte) i6;
+        }
+        return new String(copyOfRange);
+    }
+
+    public static void A01() {
+        A01 = new byte[]{76, 110, 121, 100, 98, 99, 45, 107, 100, 97, 104, 45, 97, 98, 108, 105, 100, 99, 106, 45, 107, 108, 100, 97, 104, 105, 35, 12, 39, Utf8.REPLACEMENT_BYTE, 38, 36, 39, 41, 44, 5, 41, 38, 41, 47, 45, 58};
+    }
+
+    static {
+        A01();
+    }
+
+    public RunnableC4125Dp(C4134Dy c4134Dy) {
+        this.A00 = c4134Dy;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        DownloadAction[] actions;
+        C4116De c4116De;
+        DownloadAction.Deserializer[] deserializerArr;
+        if (C4499K0.A02(this)) {
+            return;
+        }
+        try {
+            try {
+                c4116De = this.A00.A09;
+                deserializerArr = this.A00.A0E;
+                actions = c4116De.A03(deserializerArr);
+            } catch (Throwable th) {
+                Log.e(A00(27, 15, 82), A00(0, 27, 23), th);
+                actions = new DownloadAction[0];
+            }
+            this.A00.A07.post(new RunnableC4124Do(this, actions));
+        } catch (Throwable th2) {
+            C4499K0.A00(th2, this);
+        }
+    }
+}

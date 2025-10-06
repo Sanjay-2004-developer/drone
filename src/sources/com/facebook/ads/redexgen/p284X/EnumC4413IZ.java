@@ -1,0 +1,29 @@
+package com.facebook.ads.redexgen.p284X;
+
+import java.util.Arrays;
+import okio.Utf8;
+
+/* renamed from: com.facebook.ads.redexgen.X.IZ */
+/* loaded from: assets/audience_network.dex */
+public enum EnumC4413IZ {
+    A03,
+    A02;
+
+    public static byte[] A00;
+
+    public static String A00(int i2, int i3, int i4) {
+        byte[] copyOfRange = Arrays.copyOfRange(A00, i2, i2 + i3);
+        for (int i5 = 0; i5 < copyOfRange.length; i5++) {
+            copyOfRange[i5] = (byte) ((copyOfRange[i5] ^ i4) ^ 54);
+        }
+        return new String(copyOfRange);
+    }
+
+    public static void A01() {
+        A00 = new byte[]{39, 54, 34, 36, 50, 51, 46, 50, Utf8.REPLACEMENT_BYTE, 39, 55, 48, 57};
+    }
+
+    static {
+        A01();
+    }
+}

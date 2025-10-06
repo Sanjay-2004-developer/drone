@@ -1,0 +1,17 @@
+package com.amazon.device.ads;
+
+/* compiled from: MraidProperty.java */
+/* loaded from: classes.dex */
+class StateProperty extends MraidStringProperty {
+    MraidStateType stateType;
+
+    StateProperty(MraidStateType mraidStateType) {
+        super("state");
+        this.stateType = mraidStateType;
+    }
+
+    @Override // com.amazon.device.ads.MraidStringProperty
+    String getValue() {
+        return this.stateType.toString();
+    }
+}

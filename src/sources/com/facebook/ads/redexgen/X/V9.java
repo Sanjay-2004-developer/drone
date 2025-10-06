@@ -1,0 +1,30 @@
+package com.facebook.ads.redexgen.X;
+
+import java.util.Arrays;
+
+/* loaded from: assets/audience_network.dex */
+public final class V9 extends C0767Gm {
+    public static byte[] A01;
+    public final String A00;
+
+    static {
+        A01();
+    }
+
+    public static String A00(int i2, int i3, int i4) {
+        byte[] copyOfRange = Arrays.copyOfRange(A01, i2, i2 + i3);
+        for (int i5 = 0; i5 < copyOfRange.length; i5++) {
+            copyOfRange[i5] = (byte) ((copyOfRange[i5] - i4) - 23);
+        }
+        return new String(copyOfRange);
+    }
+
+    public static void A01() {
+        A01 = new byte[]{120, -99, -91, -112, -101, -104, -109, 79, -110, -98, -99, -93, -108, -99, -93, 79, -93, -88, -97, -108, 105, 79};
+    }
+
+    public V9(String str, C0763Gg c0763Gg) {
+        super(A00(0, 22, 24) + str, c0763Gg, 1);
+        this.A00 = str;
+    }
+}

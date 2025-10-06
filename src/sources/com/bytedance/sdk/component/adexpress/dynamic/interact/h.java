@@ -1,0 +1,7 @@
+package com.bytedance.sdk.component.adexpress.dynamic.interact;
+
+/* compiled from: InteractTouchListener.java */
+/* loaded from: classes2.dex */
+public interface h {
+    void a();
+}

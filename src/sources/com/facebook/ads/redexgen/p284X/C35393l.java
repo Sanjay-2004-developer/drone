@@ -1,0 +1,30 @@
+package com.facebook.ads.redexgen.p284X;
+
+import android.os.Bundle;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.view.accessibility.AccessibilityNodeProvider;
+import java.util.List;
+
+/* renamed from: com.facebook.ads.redexgen.X.3l */
+/* loaded from: assets/audience_network.dex */
+public final class C35393l {
+    /* JADX WARN: Type inference failed for: r0v0, types: [com.facebook.ads.redexgen.X.3j] */
+    public static C35373j A00(final InterfaceC35383k interfaceC35383k) {
+        return new AccessibilityNodeProvider() { // from class: com.facebook.ads.redexgen.X.3j
+            @Override // android.view.accessibility.AccessibilityNodeProvider
+            public final AccessibilityNodeInfo createAccessibilityNodeInfo(int i2) {
+                return (AccessibilityNodeInfo) InterfaceC35383k.this.A4T(i2);
+            }
+
+            @Override // android.view.accessibility.AccessibilityNodeProvider
+            public final List<AccessibilityNodeInfo> findAccessibilityNodeInfosByText(String str, int i2) {
+                return InterfaceC35383k.this.A5c(str, i2);
+            }
+
+            @Override // android.view.accessibility.AccessibilityNodeProvider
+            public final boolean performAction(int i2, int i3, Bundle bundle) {
+                return InterfaceC35383k.this.ADn(i2, i3, bundle);
+            }
+        };
+    }
+}

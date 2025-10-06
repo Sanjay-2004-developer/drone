@@ -1,0 +1,29 @@
+package com.facebook.ads.redexgen.p284X;
+
+import java.util.concurrent.atomic.AtomicReference;
+
+/* renamed from: com.facebook.ads.redexgen.X.KF */
+/* loaded from: assets/audience_network.dex */
+public final class C4514KF {
+    public static String[] A00 = {"XnOcKNlJJ8CDQQR", "VGhv6FkZrITxQRu9gbMUemqcetkh7B5f", "vVz2BTpV32jHfI", "d8hV", "Sy49NQqrKXgvTEWwSBtXX6HecYQBIBGU", "Db46iG0BOxvexN4G9aNEWNZ9mU0XJx13", "mKukGrwwCcIhJco4KmzrvmgYUSCtT5hL", "T8hiTRn5Amgadg81lccjSSIUWb1StHzV"};
+    public static final AtomicReference<InterfaceC4513KE> A01 = new AtomicReference<>(null);
+
+    public static InterfaceC4513KE A00() {
+        InterfaceC4513KE interfaceC4513KE = A01.get();
+        if (A00[5].charAt(26) != '0') {
+            throw new RuntimeException();
+        }
+        String[] strArr = A00;
+        strArr[7] = "JAkiPTeS8Sgp4wJmZ2cE1Xuhf0WoAHfE";
+        strArr[4] = "TWyum6rZOmg61QmMcVNeRxvFtffIUfDC";
+        if (interfaceC4513KE == null) {
+            InterfaceC4513KE errorLogger = new C5120U4();
+            return errorLogger;
+        }
+        return interfaceC4513KE;
+    }
+
+    public static void A01(InterfaceC4513KE interfaceC4513KE) {
+        A01.set(interfaceC4513KE);
+    }
+}
